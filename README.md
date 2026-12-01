@@ -10,8 +10,10 @@ fresh chain data. It watches every coin from its CreateEvent, reads the opening 
 SOL in the curve), buys only launches that pass, takes profit at +15%, and leaves on a
 wide stop, a 400-slot hold cap, a 100-slot stale exit, or the moment the creator sells.
 
-Dev window (kit sim, same frozen dev data as the 27 Nov sprint): **+0.0228 SOL, 25 mints,
-155 fills, max drawdown 0.004** — pilot sniper default is −0.490 SOL on the same data.
+Dev window (kit sim, same frozen dev data as the 27 Nov sprint): **grade-local resmi +0.0189 SOL,
+25 mints, 154 fills, max drawdown 0.0043, reproduced byte-for-byte** (sim kit: +0.0228 SOL /
+155 fills — sim adalah implementasi independen, angka grade-local yang mengikat).
+Pilot sniper default is −0.490 SOL on the same data.
 A 24-combo grid around the shipped setting is 24/24 positive (+0.007…+0.025 SOL).
 Tuned settings live in `strategy.ts` (`DEFAULT_PARAMS`): stake 0.02 SOL per coin,
 minRealSol 5 SOL, maxBuyers 2, maxDevBuy 1.5 SOL, TP 1500 bps, SL 5000 bps,

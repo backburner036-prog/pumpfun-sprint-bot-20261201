@@ -11,8 +11,10 @@
 // randomness, no I/O.
 //
 // TUNED DEFAULTS (this entry, 1 Dec 2026 — see ANALISA.md in the goal workspace):
-// pilot sniper default scores -0.490 SOL on the dev window; this setting scores +0.0228 SOL
-// (25 mints, 155 fills, maxDD 0.004, halves -0.019/+0.042). A 24-combo grid around it is
+// pilot sniper default scores -0.490 SOL on the dev window; this setting scores +0.0189 SOL
+// on the official grade-local (25 mints, 154 fills, maxDD 0.0043, reproduced byte for byte;
+// kit sim says +0.0228 SOL / 155 fills — the sim is an independent re-implementation, the
+// grade-local number is the binding one). A 24-combo grid around it is
 // 24/24 positive (+0.007..+0.025), so this is a plateau, not a knife edge. Chosen over the
 // grid peak (maxDevBuy 0.75 SOL, +0.0247, 22 mints) for guardrail margin: 25 mints vs the
 // 20-mint minimum. Changes vs pilot default: stake 0.10 -> 0.02 SOL, slBps 1200 -> 5000,
